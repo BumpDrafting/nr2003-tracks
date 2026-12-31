@@ -37,6 +37,7 @@ path{fill:none;stroke:currentColor;stroke-width:6;stroke-linejoin:round}
 #grid h3{font-size:18px;line-height:1.2;margin:12px 0 2px}
 .top{display:grid;grid-template-columns:minmax(0,1fr) 46px;gap:10px;flex:1}
 .top p{margin:0;font-size:15px;color:var(--soft)}
+.top .got{min-height:1.55em;color:var(--ink);font-weight:600}
 .map{color:var(--red);width:46px;height:46px;margin-top:12px}
 :root .map{color:light-dark(var(--red),#ff6a64)}
 .get{margin-top:12px;display:flex;gap:10px}
