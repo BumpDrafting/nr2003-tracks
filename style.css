@@ -20,7 +20,7 @@ h1{font-size:clamp(28px,3.3vw,43px)}
 .acts{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:46px;padding:8px 20px;border-radius:6px;background:var(--yel);color:#17181b;font-weight:700;text-decoration:none}
 .btn:hover{background:#fff}
-#mode{margin-top:20px;display:inline-flex;align-items:center;gap:.5em;min-height:44px;padding:6px 16px;border:1.5px solid rgb(255 255 255/.75);border-radius:6px;background:none;color:#fff;font-weight:600;cursor:pointer}
+#mode{grid-column:1/-1;justify-self:end;margin-bottom:-12px;display:inline-flex;align-items:center;gap:.5em;min-height:44px;padding:6px 16px;border:1.5px solid rgb(255 255 255/.75);border-radius:6px;background:none;color:#fff;font-weight:600;cursor:pointer}
 #mode[hidden]{display:none}
 #mode:hover{background:rgb(255 255 255/.15)}
 #mode svg{width:1.25em;height:1.25em}#mode path{fill:currentColor;stroke:none}
