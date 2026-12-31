@@ -1,3 +1,9 @@
+// Dark mode: follows the visitor's device until they press the button, then remembers their choice.
+{const b=document.getElementById('mode'),q=matchMedia('(prefers-color-scheme: dark)'),r=document.documentElement;
+const dark=()=>r.dataset.mode?r.dataset.mode==='dark':q.matches;
+const show=()=>{b.lastElementChild.textContent=dark()?'Light mode':'Dark mode'};
+b.onclick=()=>{r.dataset.mode=dark()?'light':'dark';try{localStorage.setItem('mode',r.dataset.mode)}catch{}show()};
+q.addEventListener('change',show);show();b.hidden=false}
 if(typeof TRACKS==='undefined')document.getElementById('count').textContent='The track list did not load. Please reload the page.';
 else{
 const $=id=>document.getElementById(id);
